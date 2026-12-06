@@ -19,6 +19,8 @@
 
 > This is entirely written by AI agents. I have no idea what they came up with, but maybe it will work.
 
+![AutonomousMoneyMaker](docs/hero.svg)
+
 ## 🧭 Vision
 
 An experiment in whether a set of mechanical investment strategies, written down as code and
